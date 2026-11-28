@@ -1,0 +1,17 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30
+pydantic>=2.7,<3
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.4
+# testing
+httpx>=0.27
+pytest>=8
+
+# Notebook (scripts/build_notebook.py --execute)
+nbformat>=5
+nbclient>=0.10
+ipykernel>=6

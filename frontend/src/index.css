@@ -1,0 +1,58 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  /* Sidebar and headings. Near-black with a little blue so it still reads as the reference's navy. */
+  --color-navy-950: #0c1120;
+  --color-navy-900: #131a2b;
+  --color-navy-800: #1c2540;
+  --color-navy-700: #2a3554;
+
+  --color-brand-50: #eef2fb;
+  --color-brand-100: #dbe4f7;
+  --color-brand-200: #b7c8ee;
+  --color-brand-300: #8ba6e0;
+  --color-brand-400: #5d82d0;
+  --color-brand-500: #3c66c4;
+  --color-brand-600: #2c53b0;
+  --color-brand-700: #234392;
+
+  --color-surface: #f4f5f7;
+  --color-line: #e1e4e9;
+
+  --color-ok: #1f8a4c;
+  --color-warn: #c27c0e;
+  --color-risk: #c93a3a;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--color-surface);
+  color: #1f2430;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Recharts draws a focus ring on click. Keyboard focus elsewhere is untouched. */
+.recharts-wrapper *:focus {
+  outline: none;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* In a layer so utility classes like text-[11px] on a <code> still win. */
+@layer base {
+  code {
+    font-family: var(--font-mono);
+    font-size: 0.92em;
+  }
+}
