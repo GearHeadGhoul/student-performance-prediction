@@ -50,7 +50,7 @@ showing placeholder data.
 You need Python 3.10 or newer and Node.js 20 or newer.
 
 ```powershell
-git clone https://github.com/<your-username>/student-performance-prediction.git
+git clone https://github.com/GearHeadGhoul/student-performance-prediction.git
 cd student-performance-prediction
 
 # Backend
